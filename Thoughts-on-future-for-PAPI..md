@@ -5,31 +5,31 @@ This was written by [@collentine](https://github.com/collentine).
 First of all the scope has expanded beyond a pure API so we might need a new name despite me liking the Acronym PAPI. Choosing a suitable name that has an easy acronym is essential for the branding and spreading of it. 
 
 Suggestions (I prefer PREG):
-Pirate Party Registry - PPREG
-PIRate Registry - PIRR
-Pirate REGistry - PREG
-Registry of Pirate Parties - REPP
+* Pirate Party Registry - PPREG
+* PIRate Registry - PIRR
+* Pirate REGistry - PREG
+* Registry of Pirate Parties - REPP
 
 ## Target/Aim
 
 I believe mostly in option #3 and working towards #4 depending on how much time we are able to dedicate and if we find someone to help with front-end parts. 
 
 1. API for developers
-	-> functional but we clearly want more than just this
+	* functional but we clearly want more than just this
 2. Backend registry
-	-> sourcing information for projects
-	-> only a few people using it actively
-	-> basic visual interface (only data needed)
+	* sourcing information for projects
+	* only a few people using it actively
+	* basic visual interface (only data needed)
 3. Registry for pirates
-	-> Pirates searching data/connections
-	-> implicit knowledge of pirates = no explaining
-	-> Reference/stats (# of parties, data, contacts)
+	* Pirates searching data/connections
+	* implicit knowledge of pirates = no explaining
+	* Reference/stats (# of parties, data, contacts)
 4. Public registry of Pirate Parties
-	-> Visual and functional UX of data
-	-> Explain basics (what is a PP, Pirate History, Global movement)
-	-> Embeddable data (e.g. wordpress plugin, pirate world)
-	-> Aggregated information (PP worldmap, soc media follower stats, top images shared)
-	-> Additional information (e.g. linking wiki-data, rss for press-releases / Pirate Times articles)
+	* Visual and functional UX of data
+	* Explain basics (what is a PP, Pirate History, Global movement)
+	* Embeddable data (e.g. wordpress plugin, pirate world)
+	* Aggregated information (PP worldmap, soc media follower stats, top images shared)
+	* Additional information (e.g. linking wiki-data, rss for press-releases / Pirate Times articles)
 
 ## Modular vs Integrated
 
